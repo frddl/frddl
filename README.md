@@ -10,15 +10,6 @@ One of the engineers behind **iTicket**, a ticketing platform in several countri
 
 **[ThirteenTabs](https://thirteentabs.com)** is my small studio. It builds and runs its own web products.
 
-| | |
-|---|---|
-| **[Skiplink](https://skiplink.dev)** | Accessibility checks on every pull request: hosted API, command line, CI |
-| **[Revelika](https://revelika.com)** | Skincare ingredients, explained with evidence |
-| **[Kilopace](https://kilopace.com)** | Printable training and nutrition journals, from your own numbers |
-| **[Scrollpace](https://scrollpace.com)** | Printable Bible reading plans, dated from the day you begin |
-| **[StackZen](https://stackzen.ai)** | AI and SaaS pricing, as the yearly bill for your team |
-| **[KripZen](https://kripzen.com)** | Safety grades for crypto exchanges, every claim linked to its source |
-
 ### Mostly writing
 
 PHP · Laravel · Filament · Go · Vue · Nuxt · MySQL · Redis · Docker
